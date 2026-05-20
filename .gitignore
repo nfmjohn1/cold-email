@@ -1,0 +1,23 @@
+# Local secrets
+.env
+.env.*
+!.env.example
+
+# Python/local runtime
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
+
+# Private exports, lead lists, and generated artifacts
+Examples/
+Claude/
+*.csv
+*.pdf
+*.log
+discovery_output.json
+performance_report.json
+duplicate_summary.json
+cross_match_duplicates.json
+enrich_cache.json
